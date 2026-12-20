@@ -51,16 +51,16 @@ pip install -r requirements.txt
 - DEBUG=True
 - ALLOWED_HOSTS=127.0.0.1,localhost
 
-5. Apply database migrations:
+6. Apply database migrations:
 ```bash
 python manage.py migrate
 ```
 
-6. Start the development server:
+7. Start the development server:
 ```bash
 python manage.py runserver
 ```
 
-7. Open http://127.0.0.1:8000/ in your browser.
+8. Open http://127.0.0.1:8000/ in your browser.
 
 
